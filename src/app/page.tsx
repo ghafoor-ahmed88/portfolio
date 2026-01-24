@@ -25,7 +25,7 @@ type SkillItem = { label: string; icon: React.ReactNode; color: string };
 
 export default function Home() {
   const aboutParagraphs = [
-    "I’m Abdul Ghafoor Ahmed, an AI Engineer and Full-Stack Developer with over 3 years of hands-on experience building clean, efficient, and user-friendly web applications. I focus on developing intelligent systems and data-driven solutions that deliver real value and meaningful user experiences.",
+    "I’m Abdul Ghafoor Ahmed, an AI Engineer and Backend Developer with over 1 years of hands-on experience building clean, efficient, and user-friendly web applications. I focus on developing intelligent systems and data-driven solutions that deliver real value and meaningful user experiences.",
     "My journey in computer science includes working on AI chatbots, enterprise-level applications, and analytics dashboards. Over the years, I’ve gained practical experience with React, Node.js, MongoDB, and data analytics using Python and Power BI.",
     "I’m driven by problem-solving through code and continuously learning new technologies to strengthen my skills and build better, more scalable solutions.",
   ];
@@ -103,7 +103,7 @@ export default function Home() {
       tags: ["AI", "Chatbot", "Knowledge Base"],
       links: [
         { label: "GitHub", href: "#" },
-        { label: "Demo", href: "#" },
+
       ],
     },
     {
@@ -138,6 +138,22 @@ export default function Home() {
         { label: "Live", href: "#" },
       ],
     },
+        {
+      title: "Real-time Chatting Application",
+      subtitle: "React + Python",
+      description:
+        "Real-time messaging platform supporting text chat, file sharing, and audio/video calling with low-latency communication.",
+      highlights: [
+        "Secure login and session handling for authenticated users",
+        "Offline message queuing so users receive missed messages when they reconnect",
+        "Peer-to-peer media streaming using WebRTC for audio and video calls",
+      ],
+      tags: ["FastAPI", "WebSockets", "WebRTC"],
+      links: [
+        { label: "GitHub", href: "https://github.com/ghafoor-ahmed88/chatting-app" },
+
+      ],
+    }
   ];
 
   return (
@@ -168,7 +184,7 @@ export default function Home() {
               className="mr-2 inline-block h-2 w-2 rounded-full"
               style={{ backgroundColor: C.accent }}
             />
-            AI Engineer & Full-Stack Developer
+            AI Engineer & Backend Developer
           </p>
 
           <h1 className="mt-2 text-3xl font-semibold tracking-tight md:text-4xl">
@@ -178,7 +194,7 @@ export default function Home() {
           </h1>
 
           <p className="mt-4 max-w-3xl text-white/70">
-            Computer Science student at UBIT (Karachi). Hands-on experience across React, Node.js,
+            Computer Science student at UBIT Karachi. Hands-on experience across React, Node.js,
             MongoDB, and data analytics using Python and Power BI.
           </p>
 
